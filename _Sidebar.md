@@ -3,6 +3,7 @@
 - [Home](./)
 - [Assets](./Assets)
   - [AssetBundleUtils](./AssetBundleUtils)
+  - [AssetBundleExtensions](./AssetBundleExtensions)
 - [Debug](./Debug)
   - [CallerUtils](./CallerUtils)
   - [InspectorDebugUtils](./InspectorDebugUtils)
@@ -11,4 +12,3 @@
 
 ## Misc
   - [EtheriumModPreloader](./EtheriumModPreloader)
-  - [AssetBundleExtensions](./AssetBundleExtensions)
