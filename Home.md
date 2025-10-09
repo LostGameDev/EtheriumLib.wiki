@@ -5,12 +5,12 @@ EtheriumLib is a library mod for Etherium that adds useful methods and features 
 
 ## Namespaces
 
-- [EtheriumLib.Assets](./Assets)
+- EtheriumLib.Assets
   - [AssetBundleUtils](./Assets/AssetBundleUtils)
-- [EtheriumLib.Debug](./Debug)
+- EtheriumLib.Debug
   - [CallerUtils](./Debug/CallerUtils)
   - [InspectorDebugUtils](./Debug/InspectorDebugUtils)
-- [EtheriumLib.UI](./UI)
+- EtheriumLib.UI
   - [ScaleformGFxUtils](./UI/ScaleformGFxUtils)
 
 ## Misc Features
