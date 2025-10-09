@@ -6,7 +6,7 @@ The `EtheriumLib.Debug` namespace provides debug functions to assist in mod deve
 
 ## Classes
 
-### [AssetBundleUtils](./AssetBundleUtils)
+### [CallerUtils](./CallerUtils)
 A helper class for loading AssetBundles and loading Assets from AssetBundles easily.
 
 ---
