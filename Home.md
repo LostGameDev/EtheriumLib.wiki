@@ -14,10 +14,8 @@ EtheriumLib is a library mod for Etherium that adds useful methods and features 
   - [ScaleformGFxUtils](./ScaleformGFxUtils)
 
 ## Misc Features
-
-- [Misc](./Misc)
-  - [EtheriumModPreloader](./EtheriumModPreloader)
-  - [AssetBundleExtensions](./AssetBundleExtensions)
+ - [EtheriumModPreloader](./EtheriumModPreloader)
+ - [AssetBundleExtensions](./AssetBundleExtensions)
 ---
 
 ## Requirements
