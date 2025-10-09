@@ -15,7 +15,7 @@ It integrates with BepInEx for logging and automatically includes the calling mo
 ---
 
 ## Namespace
-[EtheriumLib.Assets](./)
+[EtheriumLib.Assets](./Assets)
 
 ---
 
