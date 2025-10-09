@@ -8,8 +8,8 @@ EtheriumLib is a library mod for Etherium that adds useful methods and features 
 - [EtheriumLib.Assets](./Assets)
   - [AssetBundleUtils](./AssetBundleUtils)
 - [EtheriumLib.Debug](./Debug)
-  - [InspectorDebugUtils](./InspectorDebugUtils)
   - [CallerUtils](./CallerUtils)
+  - [InspectorDebugUtils](./InspectorDebugUtils)
 - [EtheriumLib.UI](./UI)
   - [ScaleformGFxUtils](./ScaleformGFxUtils)
 
