@@ -15,8 +15,9 @@ EtheriumLib is a library mod for Etherium that adds useful methods and features 
 
 ## Misc Features
 
-- [EtheriumModPreloader](./Misc/EtheriumModPreloader)
-- [AssetBundleExtensions](./Misc/AssetBundleExtensions)
+- [Misc](./Misc)
+  - [EtheriumModPreloader](./Misc/EtheriumModPreloader)
+  - [AssetBundleExtensions](./Misc/AssetBundleExtensions)
 ---
 
 ## Requirements
