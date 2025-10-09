@@ -9,8 +9,8 @@ It integrates with BepInEx for logging and automatically includes the calling mo
 
 | Method | Description |
 |--------|--------------|
-| [`LoadAssetBundle`](#loadassetbundle) | Loads an AssetBundle file and assigns it a name. |
-| [`LoadPrefabFromAssetBundle`](#loadprefabfromassetbundle) | Loads a prefab from a given AssetBundle. |
+| [`LoadAssetBundle`](#loadassetbundlebaseunityplugin-callerplugin-string-bundlename-string-assetspath) | Loads an AssetBundle file and assigns it a name. |
+| [`LoadPrefabFromAssetBundle`](#loadprefabfromassetbundlebaseunityplugin-callerplugin-assetbundle-assetbundle-string-prefabname) | Loads a prefab from a given AssetBundle. |
 
 ---
 
