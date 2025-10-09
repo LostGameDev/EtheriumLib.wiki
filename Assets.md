@@ -15,5 +15,5 @@ A helper class for loading AssetBundles and loading Assets from AssetBundles eas
 ## Related Pages
 
 - [Home](./)
-- [UI](../UI)
-- [Misc](../Misc)
+- [UI](./UI)
+- [Misc](./Misc)
