@@ -8,3 +8,6 @@
   - [InspectorDebugUtils](./InspectorDebugUtils)
 - [UI](./UI)
   - [ScaleformGFxUtils](./ScaleformGFxUtils)
+- [Misc](./Misc)
+  - [EtheriumModPreloader](./EtheriumModPreloader)
+  - [AssetBundleExtensions](./AssetBundleExtensions)
