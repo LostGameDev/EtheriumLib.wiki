@@ -7,8 +7,9 @@ The `EtheriumLib.Debug` namespace provides debug functions to assist in mod deve
 ## Classes
 
 ### [CallerUtils](./CallerUtils)
-A helper class for loading AssetBundles and loading Assets from AssetBundles easily.
-
+A debug class used to get information about a plugin (Useful for logging which plugins called what methods).
+### [InspectorDebugUtils](./InspectorDebugUtils)
+A debug class used to get information about GameObjects in a specific scene (Acting as an Inspector for the developer).
 ---
 
 ## Related Pages
