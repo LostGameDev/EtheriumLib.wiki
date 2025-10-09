@@ -1,7 +1,6 @@
 # EtheriumLib.Assets.AssetBundleUtils
 
 The `AssetBundleUtils` class provides helper methods for loading and retrieving assets from Unity AssetBundles in Etherium mods.  
-It integrates with BepInEx for logging and automatically includes the calling mod’s GUID in log entries.
 
 ---
 
