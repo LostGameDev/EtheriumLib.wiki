@@ -89,9 +89,9 @@ public class ExamplePlugin : BaseUnityPlugin
 		var prefab = AssetBundleUtils.LoadPrefabFromAssetBundle(this, bundle, "Spaceship");
 
 		if (prefab != null)
-			Instantiate(prefab);
-
-		bundle.Unload(false);
+		{
+			GameObject.Instantiate(prefab, Vector3.zero, Quaternion.identity);
+		}
 	}
 }
 
