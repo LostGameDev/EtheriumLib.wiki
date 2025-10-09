@@ -6,18 +6,18 @@ EtheriumLib is a library mod for Etherium that adds useful methods and features 
 ## Namespaces
 
 - [EtheriumLib.Assets](./Assets)
-  - [AssetBundleUtils](./Assets/AssetBundleUtils)
+  - [AssetBundleUtils](./AssetBundleUtils)
 - [EtheriumLib.Debug](./Debug)
-  - [CallerUtils](./Debug/CallerUtils)
-  - [InspectorDebugUtils](./Debug/InspectorDebugUtils)
+  - [CallerUtils](./CallerUtils)
+  - [InspectorDebugUtils](./InspectorDebugUtils)
 - [EtheriumLib.UI](./UI)
-  - [ScaleformGFxUtils](./UI/ScaleformGFxUtils)
+  - [ScaleformGFxUtils](./ScaleformGFxUtils)
 
 ## Misc Features
 
 - [Misc](./Misc)
-  - [EtheriumModPreloader](./Misc/EtheriumModPreloader)
-  - [AssetBundleExtensions](./Misc/AssetBundleExtensions)
+  - [EtheriumModPreloader](./EtheriumModPreloader)
+  - [AssetBundleExtensions](./AssetBundleExtensions)
 ---
 
 ## Requirements
@@ -33,3 +33,4 @@ Add a reference to `EtheriumLib.dll` in your project and copy it to your BepInEx
 using EtheriumLib.Assets;
 using EtheriumLib.Debug;
 using EtheriumLib.UI;
+```
