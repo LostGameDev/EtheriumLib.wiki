@@ -2,9 +2,9 @@
 
 - [Home](./)
 - [Assets](./Assets)
-  - [AssetBundleUtils](./Assets/AssetBundleUtils)
+  - [AssetBundleUtils](./AssetBundleUtils)
 - [Debug](./Debug)
-  - [CallerUtils](./Debug/CallerUtils)
-  - [InspectorDebugUtils](./Debug/InspectorDebugUtils)
+  - [CallerUtils](./CallerUtils)
+  - [InspectorDebugUtils](./InspectorDebugUtils)
 - [UI](./UI)
-  - [ScaleformGFxUtils](./UI/ScaleformGFxUtils)
+  - [ScaleformGFxUtils](./ScaleformGFxUtils)
