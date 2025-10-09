@@ -7,7 +7,7 @@ These utilities simplify the process of working with external assets in Etherium
 
 ## Classes
 
-### [AssetBundleUtils](./Assets/AssetBundleUtils)
+### [AssetBundleUtils](./AssetBundleUtils)
 A helper class for loading AssetBundles and loading Assets from AssetBundles easily.
 
 ---
