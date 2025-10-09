@@ -25,10 +25,19 @@ EtheriumLib is a library mod for Etherium that adds useful methods and features 
 ---
 
 ## Usage
-Add a reference to `EtheriumLib.dll` in your project and copy it to your BepInEx `plugins/` folder.
+Add a reference to `EtheriumLib.dll` in your project's dependencies
 
 ```csharp
 using EtheriumLib.Assets;
 using EtheriumLib.Debug;
 using EtheriumLib.UI;
 ```
+
+And add the attribute `[BepInDependency("EtheriumLib")]` underneath the attribute `[BepInProcess("Etherium.exe")]` in your Plugin.cs file
+
+---
+
+## Installation
+1. Download EtheriumLib
+2. Place the EtheriumLib DLL into the BepInEx/plugins directory
+3. Place the EtheriumModPreloader DLL into the BepInEx/patchers directory.
