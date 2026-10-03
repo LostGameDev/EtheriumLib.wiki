@@ -69,7 +69,7 @@ public class ExamplePlugin : BaseUnityPlugin
 {
 	public void static MyMethod(BaseUnityPlugin callerPlugin)
 	{
-		string modName = CallerUtils.GetPluginGUID(callerPlugin);
+		string modName = CallerUtils.GetPluginName(callerPlugin);
 		Logger.LogInfo($"Method called by: {modName}");
 	}
 }
@@ -95,8 +95,8 @@ public class ExamplePlugin : BaseUnityPlugin
 {
 	public void static MyMethod(BaseUnityPlugin callerPlugin)
 	{
-		string modName = CallerUtils.GetPluginGUID(callerPlugin);
-		string modVersion = CallerUtils.GetPluginGUID(callerPlugin);
+		string modName = CallerUtils.GetPluginName(callerPlugin);
+		string modVersion = CallerUtils.GetPluginVersion(callerPlugin);
 
 		Logger.LogInfo($"Method called by: {modName}, Version: {modVersion}");
 	}
